@@ -1,0 +1,14 @@
+C:\Users\durai\OneDrive\Documents\Banking\Banking_Console_OOPS\Banking_Console_OOPS\obj\Debug\net10.0\Banking_Console_OOPS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\durai\OneDrive\Documents\Banking\Banking_Console_OOPS\Banking_Console_OOPS\obj\Debug\net10.0\Banking_Console_OOPS.AssemblyInfoInputs.cache
+C:\Users\durai\OneDrive\Documents\Banking\Banking_Console_OOPS\Banking_Console_OOPS\obj\Debug\net10.0\Banking_Console_OOPS.AssemblyInfo.cs
+C:\Users\durai\OneDrive\Documents\Banking\Banking_Console_OOPS\Banking_Console_OOPS\obj\Debug\net10.0\Banking_Console_OOPS.csproj.CoreCompileInputs.cache
+C:\Users\durai\OneDrive\Documents\Banking\Banking_Console_OOPS\Banking_Console_OOPS\bin\Debug\net10.0\Banking_Console_OOPS.exe
+C:\Users\durai\OneDrive\Documents\Banking\Banking_Console_OOPS\Banking_Console_OOPS\bin\Debug\net10.0\Banking_Console_OOPS.deps.json
+C:\Users\durai\OneDrive\Documents\Banking\Banking_Console_OOPS\Banking_Console_OOPS\bin\Debug\net10.0\Banking_Console_OOPS.runtimeconfig.json
+C:\Users\durai\OneDrive\Documents\Banking\Banking_Console_OOPS\Banking_Console_OOPS\bin\Debug\net10.0\Banking_Console_OOPS.dll
+C:\Users\durai\OneDrive\Documents\Banking\Banking_Console_OOPS\Banking_Console_OOPS\bin\Debug\net10.0\Banking_Console_OOPS.pdb
+C:\Users\durai\OneDrive\Documents\Banking\Banking_Console_OOPS\Banking_Console_OOPS\obj\Debug\net10.0\Banking_Console_OOPS.dll
+C:\Users\durai\OneDrive\Documents\Banking\Banking_Console_OOPS\Banking_Console_OOPS\obj\Debug\net10.0\refint\Banking_Console_OOPS.dll
+C:\Users\durai\OneDrive\Documents\Banking\Banking_Console_OOPS\Banking_Console_OOPS\obj\Debug\net10.0\Banking_Console_OOPS.pdb
+C:\Users\durai\OneDrive\Documents\Banking\Banking_Console_OOPS\Banking_Console_OOPS\obj\Debug\net10.0\Banking_Console_OOPS.genruntimeconfig.cache
+C:\Users\durai\OneDrive\Documents\Banking\Banking_Console_OOPS\Banking_Console_OOPS\obj\Debug\net10.0\ref\Banking_Console_OOPS.dll
